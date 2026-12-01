@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Resonance Bridge | Resource Guide</title>
+        <meta name="description" content="Compare music education resources for instrument assistance and program funding. Use our resource finder to explore support, instrument donations, and giving options.">
+        <link rel="stylesheet" href="style.css">
+        <script src="guide.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#main-content">Skip to main content</a>
+        <header>
+            <a class="site-brand" href="index.html">
+                <img class="site-logo"
+                    src="images/resonance-bridge-logo-cream.png"
+                    alt="Resonance Bridge home"
+                    width="1143"
+                    height="533">
+            </a>
+
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="support.html">Find Support</a></li>
+                    <li><a href="give.html">Ways to Give</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="guide.html" aria-current="page">Resource Guide</a></li>
+                </ul>
+            </nav>
+        </header>
+
+    <main id="main-content">
+        <h1>Music Education Resource Guide</h1>
+
+        <p>Different organizations provide different kinds of assistance.
+        Compare the options below to find a starting point for your needs.</p>
+
+        <section aria-labelledby="comparison-heading">
+            <h2 id="comparison-heading">Compare Music Education Support</h2>
+
+            <p>Application periods and requirements vary. Visit each
+            organization's website to confirm current details.</p>
+
+            <div class="table-scroll" role="region"
+                aria-labelledby="comparison-heading" tabindex="0">
+                <table class="comparison-table">
+                    <caption>Instrument assistance and funding options</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Organization</th>
+                            <th scope="col">Support offered</th>
+                            <th scope="col">Important considerations</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <th scope="row">
+                                <a href="https://hungryformusic.org/instruments/request-an-instrument/">
+                                 Hungry for Music
+                                </a>
+                            </th>
+                            <td>Donated instruments for children facing
+                            financial barriers.</td>
+                            <td>Requests must come through eligible school
+                            staff, program directors, social workers, or
+                            school counselors. Application periods vary
+                            by applicant type.</td>
+                            </tr>
+
+                        <tr>
+                            <th scope="row">
+                                <a href="https://classicsforkids.org/apply-for-a-grant/">
+                                    Classics for Kids Foundation
+                                </a>
+                            </th>
+                            <td>Matching grants for stringed instruments
+                            used in youth music programs.</td>
+                            <td>Schools and nonprofit organizations must
+                            demonstrate need and a commitment to raising
+                            matching funds. Applications have quarterly
+                            deadlines.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section aria-labelledby="resource-form-heading">
+            <h2 id="resource-form-heading">Find Your Starting Point</h2>
+
+            <p>Choose what you would like to do, and this guide will
+            suggest where to start.</p>
+
+            <form id="resource-form" class="resource-form">
+                <label for="resource-goal">What would you like help with?</label>
+
+                <select id="resource-goal" name="resourceGoal" required>
+                    <option value="">Choose an option</option>
+                    <option value="instruments">Find instrument assistance</option>
+                    <option value="funding">Find music program funding</option>
+                    <option value="donate-instruments">Donate an instrument</option>
+                    <option value="contribute-funds">Contribute funds</option>
+                </select>
+
+                <button type="submit" class="button button-primary">
+                    Show my starting point
+                </button>
+            </form>
+
+            <div id="resource-result" aria-live="polite"></div>
+        </section>
+
+        <section aria-labelledby="prepare-heading">
+            <h2 id="prepare-heading">Before You Apply</h2>
+
+            <ul>
+                <li>Confirm that the organization serves your location.</li>
+                <li>Check who is eligible to submit an application.</li>
+                <li>Review application dates and required documents.</li>
+                <li>Check whether matching funds or other costs are involved.</li>
+            </ul>
+
+            <p>Read more on the <a href="support.html">Find Support page</a>.
+            If you would like to help others, explore
+            <a href="give.html">Ways to Give</a>.</p>
+        </section>
+    </main>
+
+        <footer>
+            <p>Connecting students, schools, and supporters with music education resources.</p>
+            <p>Assistance and donations are handled by the linked organizations.</p>
+        </footer>
+    </body>
+</html>
